@@ -1,0 +1,12 @@
+{
+  "title": "Rotary phone",
+  "checks": ["check"],
+  "cargo": ["."],
+  "files": [
+    "rotary-phone-{tag}-x86_64-unknown-linux-gnu.tar.gz",
+    "rotary-phone-{tag}-x86_64-pc-windows-msvc.zip",
+    "rotary-phone-{tag}-aarch64-apple-darwin.tar.gz"
+  ],
+  "approvalNote": "This is a test release.",
+  "mergeUpNote": "This is a test merge up."
+}
