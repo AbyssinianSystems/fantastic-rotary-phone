@@ -5,7 +5,8 @@ fn spell(number: u64) -> String {
 fn main() {
     match std::env::args().nth(1).as_deref() {
         Some("--version") => println!("rotary-phone {}", env!("CARGO_PKG_VERSION")),
-        _ => println!("Dialing {}", spell(42)),
+        Some(number) => println!("Dialing {}", spell(number.parse().unwrap_or(0))),
+        None => println!("Dialing {}", spell(42)),
     }
 }
 
